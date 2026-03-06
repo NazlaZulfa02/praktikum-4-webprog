@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-require_once __DIR__ . '/connection.php';
+require_once __DIR__ . '/header.php';
 
 $input = ambil_input_json();
 $id = $input['id'] ?? null;

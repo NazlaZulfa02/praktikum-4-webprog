@@ -22,7 +22,7 @@ Nazla/
 ├── style.css           # Styling
 ├── README.md           # Dokumentasi
 ├── api/
-│   ├── connection.php   # API bootstrap & CORS
+│   ├── header.php   # API bootstrap & CORS
 │   ├── read.php        # Endpoint read
 │   ├── create.php      # Endpoint create
 │   ├── update.php      # Endpoint update
